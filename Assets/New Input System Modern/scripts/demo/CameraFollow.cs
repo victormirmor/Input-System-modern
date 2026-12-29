@@ -7,7 +7,8 @@ public class CameraFollow : MonoBehaviour
     private Transform target;
 
     [Header("Configuración de Posición y Ángulo")]
-    public float cameraDistance = 6.0f;
+
+    [Range(3.0f,15.0f)]public float cameraDistance = 6.0f;
     public Vector3 cameraRotation = new Vector3(35f, 0f, 0f);
     public float smoothing = 5f;
 
